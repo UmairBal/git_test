@@ -9,6 +9,8 @@ floating rocks joins them for one night. The races have been at war for 300 year
 | `orbit_kaggle.ipynb` | Realistic pipeline for Kaggle (GPU T4 ×2, Internet on): candidates → automatic curation → one LoRA per character → consistency test → keyframe → 3 s Wan 2.2 video at 1080×1920 |
 | `prototype/render.py` | First 2D code-drawn test (characters as fixed "master assets") |
 | `prototype/orbit_sample_3s.mp4` | Output of the 2D prototype |
+| `SEASON1.md` | The full movie: 30 episodes in 3 acts |
+| `episodes/ep01.json` | Episode 1 shot list (16 shots, ~54 s) — machine-readable, drives the production notebook |
 
 ## Locked character sheets (never change between episodes)
 
